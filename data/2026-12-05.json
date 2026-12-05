@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-05",
+  "conclusion": "**Error al conectar con la IA.**\n\nHubo un problema al generar el análisis del mercado para el día de hoy. El error interno es: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+  "news": [
+    {
+      "id": "https://es.investing.com/news/stock-market-news/cheniere-energy-y-roivant-sciences-se-unen-al-sp-500-en-el-rebalanceo-trimestral-3954394",
+      "title": "Cheniere Energy y Roivant Sciences se unen al S&P 500 en el rebalanceo trimestral",
+      "summary": "Cheniere Energy y Roivant Sciences se unen al S&P 500 en el rebalanceo trimestral...",
+      "source": "Investing (ES)",
+      "time": "03:21 AM",
+      "url": "https://es.investing.com/news/stock-market-news/cheniere-energy-y-roivant-sciences-se-unen-al-sp-500-en-el-rebalanceo-trimestral-3954394",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/nvidia-retrasa-su-informe-10q-por-investigacion-sobre-huang-3954355",
+      "title": "NVIDIA retrasa su informe 10-Q por investigación sobre Huang",
+      "summary": "NVIDIA retrasa su informe 10-Q por investigación sobre Huang...",
+      "source": "Investing (ES)",
+      "time": "03:21 AM",
+      "url": "https://es.investing.com/news/stock-market-news/nvidia-retrasa-su-informe-10q-por-investigacion-sobre-huang-3954355",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/sp-revisa-perspectiva-de-terex-a-positiva-tras-venta-de-unidad-por-1400-millones-de-dolares-3954350",
+      "title": "S&P revisa perspectiva de Terex a positiva tras venta de unidad por 1.400 millones de dólares",
+      "summary": "S&P revisa perspectiva de Terex a positiva tras venta de unidad por 1.400 millones de dólares...",
+      "source": "Investing (ES)",
+      "time": "03:21 AM",
+      "url": "https://es.investing.com/news/stock-market-news/sp-revisa-perspectiva-de-terex-a-positiva-tras-venta-de-unidad-por-1400-millones-de-dolares-3954350",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/sp-sube-la-calificacion-de-carvana-a-bb-por-mejor-rendimiento-operativo-y-menor-apalancamiento-3954336",
+      "title": "S&P sube la calificación de Carvana a ’BB’ por mejor rendimiento operativo y menor apalancamiento",
+      "summary": "S&P sube la calificación de Carvana a ’BB’ por mejor rendimiento operativo y menor apalancamiento...",
+      "source": "Investing (ES)",
+      "time": "03:21 AM",
+      "url": "https://es.investing.com/news/stock-market-news/sp-sube-la-calificacion-de-carvana-a-bb-por-mejor-rendimiento-operativo-y-menor-apalancamiento-3954336",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-modexus-solutions-se-disparan-tras-el-cierre-93CH-3954327",
+      "title": "¿Por qué las acciones de Modexus Solutions se disparan tras el cierre?",
+      "summary": "¿Por qué las acciones de Modexus Solutions se disparan tras el cierre?...",
+      "source": "Investing (ES)",
+      "time": "03:21 AM",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-modexus-solutions-se-disparan-tras-el-cierre-93CH-3954327",
+      "category": "Mercados",
+      "impact": "neutral"
+    }
+  ]
+}
