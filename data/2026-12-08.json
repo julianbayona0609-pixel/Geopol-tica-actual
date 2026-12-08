@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-08",
+  "conclusion": "**Error al conectar con la IA.**\n\nHubo un problema al generar el análisis del mercado para el día de hoy. El error interno es: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+  "news": [
+    {
+      "id": "https://es.investing.com/news/stock-market-news/las-ventas-de-coches-en-china-caen-un-107-en-noviembre-93CH-3956636",
+      "title": "Las ventas de coches en China caen un 10,7% en noviembre",
+      "summary": "Las ventas de coches en China caen un 10,7% en noviembre...",
+      "source": "Investing (ES)",
+      "time": "07:25 AM",
+      "url": "https://es.investing.com/news/stock-market-news/las-ventas-de-coches-en-china-caen-un-107-en-noviembre-93CH-3956636",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/estas-acciones-del-sector-salud-seleccionadas-por-ia-acumulan-ganancias-de-64-y-26-3956633",
+      "title": "Estas acciones del sector salud seleccionadas por IA acumulan ganancias de +64% y +26%",
+      "summary": "Estas acciones del sector salud seleccionadas por IA acumulan ganancias de +64% y +26%...",
+      "source": "Investing (ES)",
+      "time": "07:25 AM",
+      "url": "https://es.investing.com/news/stock-market-news/estas-acciones-del-sector-salud-seleccionadas-por-ia-acumulan-ganancias-de-64-y-26-3956633",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/swiss-prime-site-espera-ganancias-por-ventas-superiores-a-60-millones-de-chf-en-2026-93CH-3956617",
+      "title": "Swiss Prime Site espera ganancias por ventas superiores a 60 millones de CHF en 2026",
+      "summary": "Swiss Prime Site espera ganancias por ventas superiores a 60 millones de CHF en 2026...",
+      "source": "Investing (ES)",
+      "time": "07:25 AM",
+      "url": "https://es.investing.com/news/stock-market-news/swiss-prime-site-espera-ganancias-por-ventas-superiores-a-60-millones-de-chf-en-2026-93CH-3956617",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/nvidia-no-enviara-los-chips-rtx-pro-5500-a-china-mientras-el-contrabando-se-traslada-a-europa-93CH-3956616",
+      "title": "Nvidia no enviará los chips RTX Pro 5500 a China mientras el contrabando se traslada a Europa",
+      "summary": "Nvidia no enviará los chips RTX Pro 5500 a China mientras el contrabando se traslada a Europa...",
+      "source": "Investing (ES)",
+      "time": "07:25 AM",
+      "url": "https://es.investing.com/news/stock-market-news/nvidia-no-enviara-los-chips-rtx-pro-5500-a-china-mientras-el-contrabando-se-traslada-a-europa-93CH-3956616",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/galenica-recorta-prevision-de-ventas-2026-por-migracion-erp-mantiene-ebit-3956603",
+      "title": "Galenica recorta previsión de ventas 2026 por migración ERP, mantiene EBIT",
+      "summary": "Galenica recorta previsión de ventas 2026 por migración ERP, mantiene EBIT...",
+      "source": "Investing (ES)",
+      "time": "07:25 AM",
+      "url": "https://es.investing.com/news/stock-market-news/galenica-recorta-prevision-de-ventas-2026-por-migracion-erp-mantiene-ebit-3956603",
+      "category": "Mercados",
+      "impact": "neutral"
+    }
+  ]
+}
