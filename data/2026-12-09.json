@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-09",
+  "conclusion": "**Error al conectar con la IA.**\n\nHubo un problema al generar el análisis del mercado para el día de hoy. El error interno es: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+  "news": [
+    {
+      "id": "https://es.investing.com/news/stock-market-news/olam-group-vende-su-participacion-en-arise-pl-por-hasta-185-millones-de-dolares-93CH-3958381",
+      "title": "Olam Group vende su participación en Arise P&L por hasta 185 millones de dólares",
+      "summary": "Olam Group vende su participación en Arise P&L por hasta 185 millones de dólares...",
+      "source": "Investing (ES)",
+      "time": "06:27 AM",
+      "url": "https://es.investing.com/news/stock-market-news/olam-group-vende-su-participacion-en-arise-pl-por-hasta-185-millones-de-dolares-93CH-3958381",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-ff-holdings-se-disparan-hoy-93CH-3958373",
+      "title": "¿Por qué las acciones de F&F Holdings se disparan hoy?",
+      "summary": "¿Por qué las acciones de F&F Holdings se disparan hoy?...",
+      "source": "Investing (ES)",
+      "time": "06:27 AM",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-ff-holdings-se-disparan-hoy-93CH-3958373",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-kolon-tissuegene-93CH-3958372",
+      "title": "¿Por qué se dispara hoy la acción de Kolon TissueGene?",
+      "summary": "¿Por qué se dispara hoy la acción de Kolon TissueGene?...",
+      "source": "Investing (ES)",
+      "time": "06:27 AM",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-kolon-tissuegene-93CH-3958372",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-con-fuerza-la-accion-de-china-resources-land-93CH-3958371",
+      "title": "¿Por qué cae hoy con fuerza la acción de China Resources Land?",
+      "summary": "¿Por qué cae hoy con fuerza la acción de China Resources Land?...",
+      "source": "Investing (ES)",
+      "time": "06:27 AM",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-con-fuerza-la-accion-de-china-resources-land-93CH-3958371",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/las-acciones-de-megaport-rebotan-tras-confirmar-impacto-minimo-del-ciberataque-3958370",
+      "title": "Las acciones de Megaport rebotan tras confirmar impacto mínimo del ciberataque",
+      "summary": "Las acciones de Megaport rebotan tras confirmar impacto mínimo del ciberataque...",
+      "source": "Investing (ES)",
+      "time": "06:27 AM",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-megaport-rebotan-tras-confirmar-impacto-minimo-del-ciberataque-3958370",
+      "category": "Mercados",
+      "impact": "neutral"
+    }
+  ]
+}
