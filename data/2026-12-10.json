@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-10",
+  "conclusion": "**Error al conectar con la IA.**\n\nHubo un problema al generar el análisis del mercado para el día de hoy. El error interno es: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+  "news": [
+    {
+      "id": "https://es.investing.com/news/stock-market-news/maersk-advierte-que-los-costes-de-combustible-seguiran-altos-hasta-el-primer-trimestre-de-2027-93CH-3960417",
+      "title": "Maersk advierte que los costes de combustible seguirán altos hasta el primer trimestre de 2027",
+      "summary": "Maersk advierte que los costes de combustible seguirán altos hasta el primer trimestre de 2027...",
+      "source": "Investing (ES)",
+      "time": "10:10 AM",
+      "url": "https://es.investing.com/news/stock-market-news/maersk-advierte-que-los-costes-de-combustible-seguiran-altos-hasta-el-primer-trimestre-de-2027-93CH-3960417",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-amc-robotics-93CH-3960416",
+      "title": "¿Por qué sube hoy la acción de AMC Robotics?",
+      "summary": "¿Por qué sube hoy la acción de AMC Robotics?...",
+      "source": "Investing (ES)",
+      "time": "10:10 AM",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-amc-robotics-93CH-3960416",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-oxford-industries-93CH-3960415",
+      "title": "¿Por qué se desploma hoy la acción de Oxford Industries?",
+      "summary": "¿Por qué se desploma hoy la acción de Oxford Industries?...",
+      "source": "Investing (ES)",
+      "time": "10:10 AM",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-se-desploma-hoy-la-accion-de-oxford-industries-93CH-3960415",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/nestle-detecta-acceso-no-autorizado-a-datos-de-la-empresa-93CH-3960414",
+      "title": "Nestlé detecta acceso no autorizado a datos de la empresa",
+      "summary": "Nestlé detecta acceso no autorizado a datos de la empresa...",
+      "source": "Investing (ES)",
+      "time": "10:10 AM",
+      "url": "https://es.investing.com/news/stock-market-news/nestle-detecta-acceso-no-autorizado-a-datos-de-la-empresa-93CH-3960414",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/esta-accion-elegida-por-nuestra-ia-se-dispara-456-desde-mayo-mira-su-estrategia-3960411",
+      "title": "Esta acción elegida por nuestra IA se dispara +456% desde mayo: mira su estrategia",
+      "summary": "Esta acción elegida por nuestra IA se dispara +456% desde mayo: mira su estrategia...",
+      "source": "Investing (ES)",
+      "time": "10:10 AM",
+      "url": "https://es.investing.com/news/stock-market-news/esta-accion-elegida-por-nuestra-ia-se-dispara-456-desde-mayo-mira-su-estrategia-3960411",
+      "category": "Mercados",
+      "impact": "neutral"
+    }
+  ]
+}
