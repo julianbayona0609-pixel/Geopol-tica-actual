@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-11",
+  "conclusion": "**Error al conectar con la IA.**\n\nHubo un problema al generar el análisis del mercado para el día de hoy. El error interno es: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+  "news": [
+    {
+      "id": "https://es.investing.com/news/stock-market-news/estrategias-como-ganar-en-bolsa-cuando-el-mercado-cae-3962302",
+      "title": "Estrategias: Cómo ganar en bolsa cuando el mercado cae",
+      "summary": "Estrategias: Cómo ganar en bolsa cuando el mercado cae...",
+      "source": "Investing (ES)",
+      "time": "11:23 AM",
+      "url": "https://es.investing.com/news/stock-market-news/estrategias-como-ganar-en-bolsa-cuando-el-mercado-cae-3962302",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/consigue-un-55-de-descuento-en-investingpro-antes-de-que-acabe-nuestra-oferta-extendida-del-cyber-monday-3962293",
+      "title": "Consigue un 55% de descuento en InvestingPro antes de que acabe nuestra oferta extendida del Cyber Monday",
+      "summary": "Consigue un 55% de descuento en InvestingPro antes de que acabe nuestra oferta extendida del Cyber Monday...",
+      "source": "Investing (ES)",
+      "time": "11:23 AM",
+      "url": "https://es.investing.com/news/stock-market-news/consigue-un-55-de-descuento-en-investingpro-antes-de-que-acabe-nuestra-oferta-extendida-del-cyber-monday-3962293",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/puede-el-mercado-bursatil-de-eeuu-resistir-dos-subidas-mas-de-la-fed-3962281",
+      "title": "¿Puede el mercado bursátil de EE.UU. resistir dos subidas más de la Fed?",
+      "summary": "¿Puede el mercado bursátil de EE.UU. resistir dos subidas más de la Fed?...",
+      "source": "Investing (ES)",
+      "time": "11:23 AM",
+      "url": "https://es.investing.com/news/stock-market-news/puede-el-mercado-bursatil-de-eeuu-resistir-dos-subidas-mas-de-la-fed-3962281",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-magnum-ice-cream-se-disparan-hoy-93CH-3962260",
+      "title": "¿Por qué las acciones de Magnum Ice Cream se disparan hoy?",
+      "summary": "¿Por qué las acciones de Magnum Ice Cream se disparan hoy?...",
+      "source": "Investing (ES)",
+      "time": "11:23 AM",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-magnum-ice-cream-se-disparan-hoy-93CH-3962260",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/la-oferta-extendida-del-cyber-monday-termina-hoy-55-de-descuento-en-investingpro-3962273",
+      "title": "La oferta extendida del Cyber Monday termina hoy: 55% de descuento en InvestingPro",
+      "summary": "La oferta extendida del Cyber Monday termina hoy: 55% de descuento en InvestingPro...",
+      "source": "Investing (ES)",
+      "time": "11:23 AM",
+      "url": "https://es.investing.com/news/stock-market-news/la-oferta-extendida-del-cyber-monday-termina-hoy-55-de-descuento-en-investingpro-3962273",
+      "category": "Mercados",
+      "impact": "neutral"
+    }
+  ]
+}
