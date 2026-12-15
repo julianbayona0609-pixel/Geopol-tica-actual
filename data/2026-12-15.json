@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-15",
+  "conclusion": "**Error al conectar con la IA.**\n\nHubo un problema al generar el análisis del mercado para el día de hoy. El error interno es: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+  "news": [
+    {
+      "id": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-toast-93CH-3966235",
+      "title": "¿Por qué caen hoy las acciones de Toast?",
+      "summary": "¿Por qué caen hoy las acciones de Toast?...",
+      "source": "Investing (ES)",
+      "time": "03:55 PM",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-toast-93CH-3966235",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/las-acciones-de-uniqure-suben-tras-publicarse-datos-de-ensayo-de-huntington-3966238",
+      "title": "Las acciones de uniQure suben tras publicarse datos de ensayo de Huntington",
+      "summary": "Las acciones de uniQure suben tras publicarse datos de ensayo de Huntington...",
+      "source": "Investing (ES)",
+      "time": "03:55 PM",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-uniqure-suben-tras-publicarse-datos-de-ensayo-de-huntington-3966238",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/altor-se-acerca-a-un-acuerdo-de-casi-1000-millones-de-euros-por-wellma-93CH-3966229",
+      "title": "Altor se acerca a un acuerdo de casi 1.000 millones de euros por Wellma",
+      "summary": "Altor se acerca a un acuerdo de casi 1.000 millones de euros por Wellma...",
+      "source": "Investing (ES)",
+      "time": "03:55 PM",
+      "url": "https://es.investing.com/news/stock-market-news/altor-se-acerca-a-un-acuerdo-de-casi-1000-millones-de-euros-por-wellma-93CH-3966229",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-sportsmans-warehouse-93CH-3966226",
+      "title": "¿Por qué se dispara hoy la acción de Sportsman’s Warehouse?",
+      "summary": "¿Por qué se dispara hoy la acción de Sportsman’s Warehouse?...",
+      "source": "Investing (ES)",
+      "time": "03:55 PM",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-se-dispara-hoy-la-accion-de-sportsmans-warehouse-93CH-3966226",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-arm-93CH-3966212",
+      "title": "¿Por qué sube hoy la acción de Arm?",
+      "summary": "¿Por qué sube hoy la acción de Arm?...",
+      "source": "Investing (ES)",
+      "time": "03:55 PM",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-arm-93CH-3966212",
+      "category": "Mercados",
+      "impact": "neutral"
+    }
+  ]
+}
