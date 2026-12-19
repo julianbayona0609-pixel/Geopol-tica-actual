@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-19",
+  "conclusion": "**Error al conectar con la IA.**\n\nHubo un problema al generar el análisis del mercado para el día de hoy. El error interno es: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+  "news": [
+    {
+      "id": "https://es.investing.com/news/stock-market-news/la-sec-elimina-una-norma-historica-de-negociacion-de-acciones-en-una-gran-reforma-del-mercado-3970619",
+      "title": "La SEC elimina una norma histórica de negociación de acciones en una gran reforma del mercado",
+      "summary": "La SEC elimina una norma histórica de negociación de acciones en una gran reforma del mercado...",
+      "source": "Investing (ES)",
+      "time": "01:01 AM",
+      "url": "https://es.investing.com/news/stock-market-news/la-sec-elimina-una-norma-historica-de-negociacion-de-acciones-en-una-gran-reforma-del-mercado-3970619",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/stellantis-planea-subir-precios-en-eeuu-en-enero-por-el-alza-en-los-costes-de-chips-3970560",
+      "title": "Stellantis planea subir precios en EE.UU. en enero por el alza en los costes de chips",
+      "summary": "Stellantis planea subir precios en EE.UU. en enero por el alza en los costes de chips...",
+      "source": "Investing (ES)",
+      "time": "01:01 AM",
+      "url": "https://es.investing.com/news/stock-market-news/stellantis-planea-subir-precios-en-eeuu-en-enero-por-el-alza-en-los-costes-de-chips-3970560",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/kroger-ficha-a-un-exdirectivo-de-walmart-como-director-de-compras-3970550",
+      "title": "Kroger ficha a un exdirectivo de Walmart como director de compras",
+      "summary": "Kroger ficha a un exdirectivo de Walmart como director de compras...",
+      "source": "Investing (ES)",
+      "time": "01:01 AM",
+      "url": "https://es.investing.com/news/stock-market-news/kroger-ficha-a-un-exdirectivo-de-walmart-como-director-de-compras-3970550",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/diagonal-therapeutics-solicita-su-opv-en-el-nasdaq-bajo-el-simbolo-diag-3970541",
+      "title": "Diagonal Therapeutics solicita su OPV en el Nasdaq bajo el símbolo DIAG",
+      "summary": "Diagonal Therapeutics solicita su OPV en el Nasdaq bajo el símbolo DIAG...",
+      "source": "Investing (ES)",
+      "time": "01:01 AM",
+      "url": "https://es.investing.com/news/stock-market-news/diagonal-therapeutics-solicita-su-opv-en-el-nasdaq-bajo-el-simbolo-diag-3970541",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/las-acciones-de-lifemd-suben-tras-anadir-glemway-de-novo-a-su-plataforma-3970535",
+      "title": "Las acciones de LifeMD suben tras añadir Glemway de Novo a su plataforma",
+      "summary": "Las acciones de LifeMD suben tras añadir Glemway de Novo a su plataforma...",
+      "source": "Investing (ES)",
+      "time": "01:01 AM",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-lifemd-suben-tras-anadir-glemway-de-novo-a-su-plataforma-3970535",
+      "category": "Mercados",
+      "impact": "neutral"
+    }
+  ]
+}
