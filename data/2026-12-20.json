@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-20",
+  "conclusion": "**Error al conectar con la IA.**\n\nHubo un problema al generar el análisis del mercado para el día de hoy. El error interno es: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+  "news": [
+    {
+      "id": "https://es.investing.com/news/stock-market-news/por-que-2027-es-lo-que-realmente-importa-para-las-acciones-de-airbus-3970797",
+      "title": "Por qué 2027 es lo que realmente importa para las acciones de Airbus",
+      "summary": "Por qué 2027 es lo que realmente importa para las acciones de Airbus...",
+      "source": "Investing (ES)",
+      "time": "12:29 AM",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-2027-es-lo-que-realmente-importa-para-las-acciones-de-airbus-3970797",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/vietjet-recibira-14-nuevos-aviones-incluidos-sus-primeros-a330neo-93CH-3970781",
+      "title": "Vietjet recibirá 14 nuevos aviones, incluidos sus primeros A330neo",
+      "summary": "Vietjet recibirá 14 nuevos aviones, incluidos sus primeros A330neo...",
+      "source": "Investing (ES)",
+      "time": "12:29 AM",
+      "url": "https://es.investing.com/news/stock-market-news/vietjet-recibira-14-nuevos-aviones-incluidos-sus-primeros-a330neo-93CH-3970781",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/irak-aprueba-acuerdos-preliminares-de-chevron-y-exxon-vinculados-al-precio-del-petroleo-3970769",
+      "title": "Irak aprueba acuerdos preliminares de Chevron y Exxon vinculados al precio del petróleo",
+      "summary": "Irak aprueba acuerdos preliminares de Chevron y Exxon vinculados al precio del petróleo...",
+      "source": "Investing (ES)",
+      "time": "12:29 AM",
+      "url": "https://es.investing.com/news/stock-market-news/irak-aprueba-acuerdos-preliminares-de-chevron-y-exxon-vinculados-al-precio-del-petroleo-3970769",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/incendio-en-planta-aeroespacial-de-safran-en-zona-industrial-de-alto-riesgo-en-francia-3970765",
+      "title": "Incendio en planta aeroespacial de Safran en zona industrial de alto riesgo en Francia",
+      "summary": "Incendio en planta aeroespacial de Safran en zona industrial de alto riesgo en Francia...",
+      "source": "Investing (ES)",
+      "time": "12:29 AM",
+      "url": "https://es.investing.com/news/stock-market-news/incendio-en-planta-aeroespacial-de-safran-en-zona-industrial-de-alto-riesgo-en-francia-3970765",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/bouygues-free-de-iliad-y-orange-firman-acuerdo-para-comprar-sfr-por-20350-millones-de-euros-3970753",
+      "title": "Bouygues, Free de Iliad y Orange firman acuerdo para comprar SFR por 20.350 millones de euros",
+      "summary": "Bouygues, Free de Iliad y Orange firman acuerdo para comprar SFR por 20.350 millones de euros...",
+      "source": "Investing (ES)",
+      "time": "12:29 AM",
+      "url": "https://es.investing.com/news/stock-market-news/bouygues-free-de-iliad-y-orange-firman-acuerdo-para-comprar-sfr-por-20350-millones-de-euros-3970753",
+      "category": "Mercados",
+      "impact": "neutral"
+    }
+  ]
+}
