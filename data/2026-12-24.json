@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-24",
+  "conclusion": "**Error al conectar con la IA.**\n\nHubo un problema al generar el análisis del mercado para el día de hoy. El error interno es: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+  "news": [
+    {
+      "id": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-se-estabilizan-tras-las-ganancias-en-wall-street-3974114",
+      "title": "Los futuros de las acciones de EE.UU. se estabilizan tras las ganancias en Wall Street",
+      "summary": "Los futuros de las acciones de EE.UU. se estabilizan tras las ganancias en Wall Street...",
+      "source": "Investing (ES)",
+      "time": "02:15 AM",
+      "url": "https://es.investing.com/news/stock-market-news/los-futuros-de-las-acciones-de-eeuu-se-estabilizan-tras-las-ganancias-en-wall-street-3974114",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/sk-hynix-invertira-10000-millones-de-dolares-en-ia-y-semiconductores-3974071",
+      "title": "SK Hynix invertirá 10.000 millones de dólares en IA y semiconductores",
+      "summary": "SK Hynix invertirá 10.000 millones de dólares en IA y semiconductores...",
+      "source": "Investing (ES)",
+      "time": "02:15 AM",
+      "url": "https://es.investing.com/news/stock-market-news/sk-hynix-invertira-10000-millones-de-dolares-en-ia-y-semiconductores-3974071",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/las-acciones-de-wolfspeed-suben-tras-formalizar-micron-una-participacion-del-96-3974027",
+      "title": "Las acciones de Wolfspeed suben tras formalizar Micron una participación del 9,6%",
+      "summary": "Las acciones de Wolfspeed suben tras formalizar Micron una participación del 9,6%...",
+      "source": "Investing (ES)",
+      "time": "02:15 AM",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-wolfspeed-suben-tras-formalizar-micron-una-participacion-del-96-3974027",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/openai-busca-espacio-de-oficinas-en-toronto-para-expandirse-en-canada-93CH-3974007",
+      "title": "OpenAI busca espacio de oficinas en Toronto para expandirse en Canadá",
+      "summary": "OpenAI busca espacio de oficinas en Toronto para expandirse en Canadá...",
+      "source": "Investing (ES)",
+      "time": "02:15 AM",
+      "url": "https://es.investing.com/news/stock-market-news/openai-busca-espacio-de-oficinas-en-toronto-para-expandirse-en-canada-93CH-3974007",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/las-acciones-de-relmada-suben-tras-presentar-solicitud-ind-para-cancer-de-vejiga-3974000",
+      "title": "Las acciones de Relmada suben tras presentar solicitud IND para cáncer de vejiga",
+      "summary": "Las acciones de Relmada suben tras presentar solicitud IND para cáncer de vejiga...",
+      "source": "Investing (ES)",
+      "time": "02:15 AM",
+      "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-relmada-suben-tras-presentar-solicitud-ind-para-cancer-de-vejiga-3974000",
+      "category": "Mercados",
+      "impact": "neutral"
+    }
+  ]
+}
