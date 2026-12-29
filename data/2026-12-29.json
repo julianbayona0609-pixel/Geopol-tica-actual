@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-29",
+  "conclusion": "**Error al conectar con la IA.**\n\nHubo un problema al generar el análisis del mercado para el día de hoy. El error interno es: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+  "news": [
+    {
+      "id": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-rebotan-mientras-los-inversores-ignoran-los-ataques-a-cuba-y-las-restricciones-a-los-chips-3975211",
+      "title": "Las bolsas asiáticas rebotan mientras los inversores ignoran los ataques a Cuba y las restricciones a los chips",
+      "summary": "Las bolsas asiáticas rebotan mientras los inversores ignoran los ataques a Cuba y las restricciones a los chips...",
+      "source": "Investing (ES)",
+      "time": "04:07 AM",
+      "url": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-rebotan-mientras-los-inversores-ignoran-los-ataques-a-cuba-y-las-restricciones-a-los-chips-3975211",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/la-app-china-de-ia-tipsy-duplica-su-valoracion-a-mas-de-1000-millones-de-dolares-3975208",
+      "title": "La app china de IA Tipsy duplica su valoración a más de 1.000 millones de dólares",
+      "summary": "La app china de IA Tipsy duplica su valoración a más de 1.000 millones de dólares...",
+      "source": "Investing (ES)",
+      "time": "04:07 AM",
+      "url": "https://es.investing.com/news/stock-market-news/la-app-china-de-ia-tipsy-duplica-su-valoracion-a-mas-de-1000-millones-de-dolares-3975208",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-china-vanke-93CH-3975205",
+      "title": "¿Por qué caen hoy las acciones de China Vanke?",
+      "summary": "¿Por qué caen hoy las acciones de China Vanke?...",
+      "source": "Investing (ES)",
+      "time": "04:07 AM",
+      "url": "https://es.investing.com/news/stock-market-news/por-que-caen-hoy-las-acciones-de-china-vanke-93CH-3975205",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/china-vanke-planea-reestructurar-bonos-domesticos-por-1900-millones-de-dolares-3975203",
+      "title": "China Vanke planea reestructurar bonos domésticos por 1.900 millones de dólares",
+      "summary": "China Vanke planea reestructurar bonos domésticos por 1.900 millones de dólares...",
+      "source": "Investing (ES)",
+      "time": "04:07 AM",
+      "url": "https://es.investing.com/news/stock-market-news/china-vanke-planea-reestructurar-bonos-domesticos-por-1900-millones-de-dolares-3975203",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/singapur-acusa-a-megaspeed-por-presunto-contrabando-de-chips-nvidia-3975201",
+      "title": "Singapur acusa a Megaspeed por presunto contrabando de chips Nvidia",
+      "summary": "Singapur acusa a Megaspeed por presunto contrabando de chips Nvidia...",
+      "source": "Investing (ES)",
+      "time": "04:07 AM",
+      "url": "https://es.investing.com/news/stock-market-news/singapur-acusa-a-megaspeed-por-presunto-contrabando-de-chips-nvidia-3975201",
+      "category": "Mercados",
+      "impact": "neutral"
+    }
+  ]
+}
