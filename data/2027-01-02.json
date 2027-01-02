@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-02",
+  "conclusion": "**Error al conectar con la IA.**\n\nHubo un problema al generar el análisis del mercado para el día de hoy. El error interno es: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+  "news": [
+    {
+      "id": "https://es.investing.com/news/stock-market-news/cisco-la-mejor-accion-del-dow-30-en-2026-nike-la-peor-3976969",
+      "title": "Cisco, la mejor acción del Dow 30 en 2026; Nike, la peor",
+      "summary": "Cisco, la mejor acción del Dow 30 en 2026; Nike, la peor...",
+      "source": "Investing (ES)",
+      "time": "02:26 AM",
+      "url": "https://es.investing.com/news/stock-market-news/cisco-la-mejor-accion-del-dow-30-en-2026-nike-la-peor-3976969",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/rebajas-de-ano-nuevo-las-acciones-ia-de-enero-ya-estan-disponibles-con-un-55-de-descuento-3976945",
+      "title": "REBAJAS DE AÑO NUEVO: Las selecciones de acciones con IA de enero ya están disponibles. Accede a ellas con un 55% de descuento",
+      "summary": "REBAJAS DE AÑO NUEVO: Las selecciones de acciones con IA de enero ya están disponibles. Accede a ellas con un 55% de descuento...",
+      "source": "Investing (ES)",
+      "time": "02:26 AM",
+      "url": "https://es.investing.com/news/stock-market-news/rebajas-de-ano-nuevo-las-acciones-ia-de-enero-ya-estan-disponibles-con-un-55-de-descuento-3976945",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/totalenergies-invertira-16582-millones-de-dolares-mas-en-su-jv-con-adani-green-93CH-3976919",
+      "title": "TotalEnergies invertirá 165,82 millones de dólares más en su JV con Adani Green",
+      "summary": "TotalEnergies invertirá 165,82 millones de dólares más en su JV con Adani Green...",
+      "source": "Investing (ES)",
+      "time": "02:26 AM",
+      "url": "https://es.investing.com/news/stock-market-news/totalenergies-invertira-16582-millones-de-dolares-mas-en-su-jv-con-adani-green-93CH-3976919",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/nio-registra-una-caida-del-26-en-las-entregas-de-vehiculos-electricos-en-diciembre-93CH-3976912",
+      "title": "NIO registra una caída del 26% en las entregas de vehículos eléctricos en diciembre",
+      "summary": "NIO registra una caída del 26% en las entregas de vehículos eléctricos en diciembre...",
+      "source": "Investing (ES)",
+      "time": "02:26 AM",
+      "url": "https://es.investing.com/news/stock-market-news/nio-registra-una-caida-del-26-en-las-entregas-de-vehiculos-electricos-en-diciembre-93CH-3976912",
+      "category": "Mercados",
+      "impact": "neutral"
+    },
+    {
+      "id": "https://es.investing.com/news/stock-market-news/xpeng-anuncia-un-aumento-del-61-en-entregas-de-diciembre-93CH-3976911",
+      "title": "XPENG anuncia un aumento del 61% en entregas de diciembre",
+      "summary": "XPENG anuncia un aumento del 61% en entregas de diciembre...",
+      "source": "Investing (ES)",
+      "time": "02:26 AM",
+      "url": "https://es.investing.com/news/stock-market-news/xpeng-anuncia-un-aumento-del-61-en-entregas-de-diciembre-93CH-3976911",
+      "category": "Mercados",
+      "impact": "neutral"
+    }
+  ]
+}
